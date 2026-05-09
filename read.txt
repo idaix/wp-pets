@@ -1,0 +1,9 @@
+run : docker-compose up -d
+
+stop : docker-compose stop
+
+restart later : docker-compose start
+
+check status : docker-compose ps
+
+http://localhost:8080
